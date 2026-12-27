@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" width="600" height="480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff1f2"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#e11d48" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#e11d48" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#0f172a" flood-opacity="0.20"/>
+    </filter>
+  </defs>
+  <rect width="600" height="480" rx="28" fill="url(#bg)"/>
+  <circle cx="300" cy="220" r="210" fill="url(#glow)"/>
+  <ellipse cx="300" cy="390" rx="165" ry="20" fill="#0f172a" opacity="0.10"/>
+  <g filter="url(#shadow)">
+    <path d="M126 286 C126 242 178 214 236 186 L278 164 L322 210 C366 230 444 236 476 266 C486 276 488 300 472 308 L150 318 C132 318 124 302 126 286 Z" fill="#e11d48"/>
+    <path d="M132 302 L478 292 C486 292 490 314 478 324 L152 336 C130 336 122 316 132 302 Z" fill="#f8fafc"/>
+    <path d="M210 212 L288 264" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+    <path d="M242 198 L314 252" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
+    <path d="M268 180 L292 198 M286 196 L310 214" stroke="#0f172a" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <text x="300" y="446" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" fill="#475569" letter-spacing="1.6">STRIDEMAX RUNNING SHOES</text>
+</svg>

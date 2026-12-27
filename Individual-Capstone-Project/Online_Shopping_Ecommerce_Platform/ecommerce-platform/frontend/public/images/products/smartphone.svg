@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" width="600" height="480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5f3ff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#0f172a" flood-opacity="0.20"/>
+    </filter>
+  </defs>
+  <rect width="600" height="480" rx="28" fill="url(#bg)"/>
+  <circle cx="300" cy="220" r="210" fill="url(#glow)"/>
+  <ellipse cx="300" cy="390" rx="165" ry="20" fill="#0f172a" opacity="0.10"/>
+  <g filter="url(#shadow)">
+    <rect x="218" y="68" width="164" height="318" rx="30" fill="#0f172a"/>
+    <rect x="228" y="78" width="144" height="298" rx="22" fill="url(#phnGrad)"/>
+    <defs><linearGradient id="phnGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#7c3aed"/><stop offset="50%" stop-color="#4f46e5"/><stop offset="100%" stop-color="#ec4899"/></linearGradient></defs>
+    <rect x="270" y="88" width="60" height="14" rx="7" fill="#0f172a"/>
+    <circle cx="300" cy="200" r="46" fill="#fff" opacity="0.16"/>
+    <rect x="246" y="294" width="108" height="58" rx="14" fill="#0f172a" opacity="0.32"/>
+    <circle cx="268" cy="323" r="12" fill="#22d3ee"/>
+    <circle cx="300" cy="323" r="12" fill="#fb923c"/>
+    <circle cx="332" cy="323" r="12" fill="#4ade80"/>
+    <rect x="272" y="362" width="56" height="4" rx="2" fill="#fff" opacity="0.8"/>
+  </g>
+  <text x="300" y="446" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" fill="#475569" letter-spacing="1.6">AEROPHONE X1 5G</text>
+</svg>

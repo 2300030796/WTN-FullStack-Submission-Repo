@@ -1,0 +1,9 @@
+﻿=== CAPSTONE JWT + RBAC SECURITY VERIFICATION ===
+Unauthenticated GET /api/students -> HTTP 403 (Expected 401/403)
+ADMIN Login -> Role: ADMIN | Token len: 224
+ADMIN GET /api/students count: 4
+ADMIN GET /api/courses count: 3
+ADMIN GET /api/marks count: 4
+STUDENT Login -> Role: STUDENT
+STUDENT GET /api/students -> HTTP 200 OK (count=4)
+STUDENT POST /api/students -> HTTP 403 Forbidden (RBAC enforced!)

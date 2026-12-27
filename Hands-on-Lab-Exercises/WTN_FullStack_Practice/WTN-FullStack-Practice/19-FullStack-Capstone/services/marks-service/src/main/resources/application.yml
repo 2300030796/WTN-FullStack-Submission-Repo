@@ -1,0 +1,36 @@
+server:
+  port: 9083
+spring:
+  application:
+    name: CAPSTONE-MARKS-SERVICE
+  datasource:
+    url: jdbc:mysql://localhost:3306/wtn_capstone_marks_db?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+    username: root
+    password: root
+  jpa:
+    hibernate:
+      ddl-auto: update
+  kafka:
+    bootstrap-servers: localhost:9092
+    consumer:
+      group-id: capstone-marks-group
+      auto-offset-reset: earliest
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+app:
+  jwt:
+    secret: ${JWT_SECRET:WTNFullStackCapstoneSuperSecretKey2026ForHS256JWT!}
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:9761/eureka/
+  instance:
+    prefer-ip-address: true
+resilience4j:
+  circuitbreaker:
+    instances:
+      capstoneCourseCB:
+        slidingWindowSize: 4
+        minimumNumberOfCalls: 2
+        failureRateThreshold: 50
+        waitDurationInOpenState: 10s

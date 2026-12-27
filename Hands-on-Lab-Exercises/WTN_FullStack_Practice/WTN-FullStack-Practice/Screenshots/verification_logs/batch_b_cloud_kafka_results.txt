@@ -1,0 +1,13 @@
+﻿=== 09 EUREKA APPS ===
+Registered apps: API-GATEWAY, MARKS-SERVICE, STUDENT-SERVICE, COURSE-SERVICE
+=== 09 OPENFEIGN REPORT (DIRECT :8083) ===
+=== 10 SPRING CLOUD GATEWAY (:8080) ===
+=== 11 RESILIENCE4J (CLOSED -> COURSE DOWN -> OPEN + FALLBACK) ===
+Healthy call: {"failureRate":-1.0,"data":{"courseId":1,"courseCode":"CS301","courseName":"Spring Boot Microservices","credits":4,"instructor":"Dr. Rajesh Kumar"},"circuitBreakerState":"CLOSED","bufferedCalls":1}
+Failure call 1: {"failureRate":50.0,"data":{"message":"Resilience4J CircuitBreaker triggered fallback","reason":"ResourceAccessException: I/O error on GET request for \"http://localhost:8082/courses/1\": Connection refused: connect","fallback":true,"courseId":1,"courseName":"Fallback Course (Service Temporarily Unavailable)","timestamp":"2026-12-27T18:04:16.121643400"},"circuitBreakerState":"OPEN","bufferedCalls":2}
+Failure call 2: {"failureRate":50.0,"data":{"message":"Resilience4J CircuitBreaker triggered fallback","reason":"CallNotPermittedException: CircuitBreaker \u0027courseServiceCB\u0027 is OPEN and does not permit further calls","fallback":true,"courseId":1,"courseName":"Fallback Course (Service Temporarily Unavailable)","timestamp":"2026-12-27T18:04:16.134164200"},"circuitBreakerState":"OPEN","bufferedCalls":2}
+State after failures: {"name":"courseServiceCB","state":"OPEN","successfulCalls":1,"failedCalls":1,"notPermittedCalls":1,"failureRate":50.0}
+Failure call 3 (OPEN circuit): {"failureRate":50.0,"data":{"message":"Resilience4J CircuitBreaker triggered fallback","reason":"CallNotPermittedException: CircuitBreaker \u0027courseServiceCB\u0027 is OPEN and does not permit further calls","fallback":true,"courseId":1,"courseName":"Fallback Course (Service Temporarily Unavailable)","timestamp":"2026-12-27T18:04:16.143923500"},"circuitBreakerState":"OPEN","bufferedCalls":2}
+=== 12 APACHE KAFKA (PRODUCER :8085 -> BROKER :9092 -> CONSUMER :8086) ===
+PRODUCER: {"topic":"student-events","event":{"eventType":"STUDENT_REGISTERED","studentId":501,"studentName":"Meera Krishnan","department":"IT","email":"meera@wtn.edu","timestamp":"2026-12-27T18:04:16.405778200"},"status":"PUBLISHED"}
+CONSUMER: {"count":1,"events":[{"action":"Initialized empty marks profile for newly registered student","receivedAt":"2026-12-27T18:04:16.791425100","payload":"{\"eventType\":\"STUDENT_REGISTERED\",\"studentId\":501,\"studentName\":\"Meera Krishnan\",\"department\":\"IT\",\"email\":\"meera@wtn.edu\",\"timestamp\":\"2026-12-27T18:04:16.405778200\"}"}]}

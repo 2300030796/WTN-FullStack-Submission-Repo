@@ -1,0 +1,4 @@
+Aarav Sharma (CSE) - Marks: 88.5 | Grade: A
+Priya Nair (ECE) - Marks: 94 | Grade: A+
+Rohan Verma (IT) - Marks: 73 | Grade: B+
+Generated via Node.js fs module

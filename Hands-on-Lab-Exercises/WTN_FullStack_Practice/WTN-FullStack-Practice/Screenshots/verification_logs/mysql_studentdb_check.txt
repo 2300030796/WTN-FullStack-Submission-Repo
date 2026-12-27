@@ -1,0 +1,11 @@
+﻿Tables_in_studentdb
+students
+student_id	student_name	department	email	marks
+1	Aarav Sharma	CSE	aarav.sharma@wtn.edu	88.5
+2	Priya Nair	ECE	priya.nair@wtn.edu	92
+3	Rohan Verma	CSE	rohan.verma@wtn.edu	76
+4	Sneha Reddy	IT	sneha.reddy@wtn.edu	84.5
+5	Karthik Iyer	MECH	karthik.iyer@wtn.edu	69
+6	Ananya Gupta	CSE	ananya.gupta@wtn.edu	95
+7	Vikram Patel	ECE	vikram.patel@wtn.edu	71.5
+8	Meera Krishnan	IT	meera.krishnan@wtn.edu	89

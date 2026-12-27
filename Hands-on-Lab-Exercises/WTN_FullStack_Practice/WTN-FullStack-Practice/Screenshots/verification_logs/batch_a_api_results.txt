@@ -1,0 +1,17 @@
+﻿=== EX01 REST API (8091) ===
+{"value":[{"studentId":1,"studentName":"Aarav Sharma","department":"CSE","email":"aarav.sharma@wtn.edu","marks":88.5},{"studentId":2,"studentName":"Priya Nair","department":"ECE","email":"priya.nair@wtn.edu","marks":92.0},{"studentId":3,"studentName":"Rohan Verma","department":"IT","email":"rohan.verma@wtn.edu","marks":76.5}],"Count":3}
+=== EX02 JPA & MYSQL (8092) ===
+ALL COUNT: 8
+CSE DEPT: {"value":[{"studentId":1,"studentName":"Aarav Sharma","department":"CSE","email":"aarav.sharma@wtn.edu","marks":88.5},{"studentId":3,"studentName":"Rohan Verma","department":"CSE","email":"rohan.verma@wtn.edu","marks":76.0},{"studentId":6,"studentName":"Ananya Gupta","department":"CSE","email":"ananya.gupta@wtn.edu","marks":95.0}],"Count":3}
+MARKS > 85: {"value":[{"studentId":1,"studentName":"Aarav Sharma","department":"CSE","email":"aarav.sharma@wtn.edu","marks":88.5},{"studentId":2,"studentName":"Priya Nair","department":"ECE","email":"priya.nair@wtn.edu","marks":92.0},{"studentId":6,"studentName":"Ananya Gupta","department":"CSE","email":"ananya.gupta@wtn.edu","marks":95.0},{"studentId":8,"studentName":"Meera Krishnan","department":"IT","email":"meera.krishnan@wtn.edu","marks":89.0}],"Count":4}
+=== EX03 ADVANCED JPA (8093) ===
+PAGINATED: {"content":[{"studentId":5,"studentName":"Ananya Gupta","email":"ananya@wtn.edu","marks":96.0,"address":{"id":5,"street":"90 Park Street","city":"Kolkata","state":"WB","pinCode":"700016"},"department":{"id":1,"name":"CSE","headOfDepartment":"Dr. Rajesh Kumar"},"courses":["@{id=1; courseCode=CS301; courseName=Spring Boot; credits=4}","@{id=3; courseCode=CS303; courseName=Microservices \u0026 Cloud; credits=4}","@{id=2; courseCode=CS302; courseName=React \u0026 TypeScript; credits=3}"]},{"studentId":1,"studentName":"Priya Nair","email":"priya@wtn.edu","marks":94.0,"address":{"id":1,"street":"45 Anna Salai","city":"Chennai","state":"TN","pinCode":"600002"},"department":{"id":2,"name":"ECE","headOfDepartment":"Dr. Lakshmi Narayanan"},"courses":["@{id=1; courseCode=CS301; courseName=Spring Boot; credits=4}","@{id=2; courseCode=CS302; courseName=React \u0026 TypeScript; credits=3}"]}],"pageable":{"pageNumber":0,"pageSize":2,"sort":{"empty":false,"sorted":true,"unsorted":false},"offset":0,"paged":true,"unpaged":false},"totalPages":3,"totalElements":6,"last":false,"size":2,"number":0,"sort":{"empty":false,"sorted":true,"unsorted":false},"numberOfElements":2,"first":true,"empty":false}
+DEPT SUMMARY: {"value":[{"department":"CSE","studentCount":3,"averageMarks":86.83},{"department":"ECE","studentCount":2,"averageMarks":81.75},{"department":"IT","studentCount":1,"averageMarks":85.0}],"Count":3}
+COURSE CS301: Priya Nair, Sneha Reddy, Aarav Sharma, Ananya Gupta
+CITY BENGALURU: Aarav Sharma, Karthik Iyer
+=== EX04 VALIDATION & EXCEPTIONS (8094) ===
+404 StudentNotFoundException: 
+400 InvalidMarksException: 
+400 @Valid Failure: 
+=== EX06 SWAGGER OPENAPI (8096) ===
+OpenAPI version: 3.1.0 | Title: Student Management REST API | Paths: /students/{id}, /students

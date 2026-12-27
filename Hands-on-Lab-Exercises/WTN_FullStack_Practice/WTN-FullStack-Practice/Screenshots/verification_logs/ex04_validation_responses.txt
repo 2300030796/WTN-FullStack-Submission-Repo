@@ -1,0 +1,5 @@
+﻿=== EX04 VALIDATION & EXCEPTION JSON RESPONSES ===
+GET /students/999 (404): {"timestamp":"2026-12-27T18:02:00.580379800","message":"Student not found with ID: 999","error":"STUDENT_NOT_FOUND","status":404}
+PATCH marks=120 (400): {"timestamp":"2026-12-27T18:02:00.779680200","message":"Marks must be between 0 and 100. Received: 120.0","error":"INVALID_MARKS","status":400}
+POST invalid @Valid (400): {"details":{"studentName":"Student name is required","marks":"Marks cannot exceed 100","email":"Please provide a valid email address"},"error":"VALIDATION_FAILED","timestamp":"2026-12-27T18:02:00.971043800","status":400}
+POST duplicate email (409): {"timestamp":"2026-12-27T18:02:01.216105400","message":"Student already exists with email: aarav.sharma@wtn.edu","error":"DUPLICATE_STUDENT","status":409}

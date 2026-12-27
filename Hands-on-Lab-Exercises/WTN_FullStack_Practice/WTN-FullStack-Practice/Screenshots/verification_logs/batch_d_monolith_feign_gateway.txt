@@ -1,0 +1,11 @@
+﻿=== 07 MONOLITH (:8097) ===
+Depts: 2
+Students: 2
+Courses: 2
+Marks: 3
+=== 09 OPENFEIGN REPORT (DIRECT :8083) ===
+{"results":[{"course":{"courseId":1,"courseCode":"CS301","courseName":"Spring Boot Microservices","credits":4,"instructor":"Dr. Rajesh Kumar"},"mark":{"markId":1,"studentId":1,"courseId":1,"score":91.0,"grade":"A+","examType":"FINAL"}},{"course":{"courseId":2,"courseCode":"CS302","courseName":"React \u0026 Modern Frontend","credits":3,"instructor":"Prof. Divya Menon"},"mark":{"markId":2,"studentId":1,"courseId":2,"score":86.0,"grade":"A","examType":"FINAL"}}],"student":{"studentId":1,"studentName":"Aarav Sharma","department":"CSE","email":"aarav.sharma@wtn.edu","marks":88.5}}
+=== 10 SPRING CLOUD GATEWAY (:8080) ===
+GW /api/students: 4 records
+GW /api/courses: 4 records
+GW /api/marks/report/1: {"results":[{"course":{"courseId":1,"courseCode":"CS301","courseName":"Spring Boot Microservices","credits":4,"instructor":"Dr. Rajesh Kumar"},"mark":{"markId":1,"studentId":1,"courseId":1,"score":91.0,"grade":"A+","examType":"FINAL"}},{"course":{"courseId":2,"courseCode":"CS302","courseName":"React \u0026 Modern Frontend","credits":3,"instructor":"Prof. Divya Menon"},"mark":{"markId":2,"studentId":1,"courseId":2,"score":86.0,"grade":"A","examType":"FINAL"}}],"student":{"studentId":1,"studentName":"Aarav Sharma","department":"CSE","email":"aarav.sharma@wtn.edu","marks":88.5}}

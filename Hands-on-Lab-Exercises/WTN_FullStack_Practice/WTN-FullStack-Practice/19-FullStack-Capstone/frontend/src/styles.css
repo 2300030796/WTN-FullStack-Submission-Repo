@@ -1,0 +1,30 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', system-ui, sans-serif; background: #0f172a; color: #e2e8f0; min-height: 100vh; }
+.topbar { background: #1e293b; border-bottom: 1px solid #334155; padding: 14px 28px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+.brand { font-weight: 800; font-size: 1.15rem; color: #60a5fa; }
+.shell { max-width: 1200px; margin: 24px auto; padding: 0 20px; }
+.card { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 20px; margin-bottom: 18px; }
+.kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin-bottom: 18px; }
+.kpi { background: linear-gradient(135deg, #1e3a8a, #1e293b); border: 1px solid #3b82f6; border-radius: 12px; padding: 18px; }
+.kpi .label { color: #93c5fd; font-size: 0.85rem; }
+.kpi .val { font-size: 1.9rem; font-weight: 800; margin-top: 4px; }
+.tabs { display: flex; gap: 8px; margin-bottom: 18px; flex-wrap: wrap; }
+.tab { background: #1e293b; color: #cbd5e1; border: 1px solid #334155; padding: 8px 16px; border-radius: 8px; cursor: pointer; font-weight: 600; }
+.tab.active { background: #2563eb; border-color: #2563eb; color: #fff; }
+.btn { background: #2563eb; color: #fff; border: none; padding: 9px 16px; border-radius: 8px; cursor: pointer; font-weight: 600; }
+.btn:hover { background: #3b82f6; }
+.btn-danger { background: #dc2626; }
+.btn-ghost { background: #334155; color: #e2e8f0; }
+input, select { width: 100%; padding: 9px 12px; background: #0f172a; border: 1px solid #475569; border-radius: 8px; color: #f8fafc; margin-top: 4px; }
+label { display: block; font-size: 0.82rem; color: #94a3b8; margin-top: 10px; }
+.form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; align-items: end; }
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #334155; font-size: 0.9rem; }
+th { color: #93c5fd; }
+.badge { padding: 3px 10px; border-radius: 999px; font-size: 0.75rem; font-weight: 700; background: #1d4ed8; color: #fff; }
+.badge-admin { background: #dc2626; }
+.badge-faculty { background: #059669; }
+.badge-student { background: #2563eb; }
+.alert { background: #7f1d1d; border: 1px solid #ef4444; color: #fecaca; padding: 10px 14px; border-radius: 8px; margin-bottom: 12px; }
+.ok { background: #064e3b; border: 1px solid #10b981; color: #d1fae5; padding: 10px 14px; border-radius: 8px; margin-bottom: 12px; }
+.login-wrap { max-width: 440px; margin: 70px auto; }

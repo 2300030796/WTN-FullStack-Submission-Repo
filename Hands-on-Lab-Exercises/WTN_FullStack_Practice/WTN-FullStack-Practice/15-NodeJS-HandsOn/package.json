@@ -1,0 +1,10 @@
+{
+  "name": "wtn-nodejs-handson",
+  "version": "1.0.0",
+  "description": "Exercise 15: Node.js HTTP server, modules, buffers, streams, fs",
+  "main": "server.js",
+  "scripts": {
+    "demo": "node demo.js",
+    "start": "node server.js"
+  }
+}

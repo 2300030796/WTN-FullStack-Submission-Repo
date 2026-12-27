@@ -1,0 +1,11 @@
+html, body { height: 100%; margin: 0; font-family: 'Segoe UI', Roboto, sans-serif; background: #f3f6fb; color: #0f172a; }
+.container { max-width: 1180px; margin: 20px auto; padding: 0 20px; }
+.kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 18px; }
+.two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px; margin-bottom: 18px; }
+.pass-badge { background: #d1fae5; color: #065f46; padding: 2px 10px; border-radius: 12px; font-weight: 600; font-size: 12px; }
+.warn-badge { background: #fef3c7; color: #92400e; padding: 2px 10px; border-radius: 12px; font-weight: 600; font-size: 12px; }
+.fail-badge { background: #fee2e2; color: #991b1b; padding: 2px 10px; border-radius: 12px; font-weight: 600; font-size: 12px; }
+.spacer { flex: 1 1 auto; }
+.nav-btn { color: #fff !important; }
+.error-banner { background: #fee2e2; color: #991b1b; padding: 10px 14px; border-radius: 8px; margin-bottom: 12px; }
+.info-banner { background: #dbeafe; color: #1e40af; padding: 10px 14px; border-radius: 8px; margin-bottom: 12px; }

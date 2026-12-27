@@ -1,0 +1,105 @@
+{
+  "info": {
+    "name": "WTN Full Stack - All Backend & Capstone APIs",
+    "_postman_id": "wtn-fullstack-2026-collection",
+    "description": "Complete Postman collection for Wipro TalentNext Exercises 01-12, Mini-Project, and Full Stack Capstone (JWT/RBAC).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "jwtToken", "value": "" }
+  ],
+  "item": [
+    {
+      "name": "01-06 Student CRUD (Swagger :8096)",
+      "item": [
+        { "name": "GET All Students", "request": { "method": "GET", "url": "http://localhost:8096/students" } },
+        { "name": "GET Student By ID", "request": { "method": "GET", "url": "http://localhost:8096/students/1" } },
+        {
+          "name": "POST Create Student",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"studentName\": \"Kavya Menon\",\n  \"department\": \"CSE\",\n  \"email\": \"kavya.menon@wtn.edu\",\n  \"marks\": 91.5\n}" },
+            "url": "http://localhost:8096/students"
+          }
+        },
+        {
+          "name": "PUT Update Student",
+          "request": {
+            "method": "PUT",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"studentName\": \"Kavya Menon\",\n  \"department\": \"IT\",\n  \"email\": \"kavya.menon@wtn.edu\",\n  \"marks\": 94.0\n}" },
+            "url": "http://localhost:8096/students/1"
+          }
+        },
+        { "name": "DELETE Student", "request": { "method": "DELETE", "url": "http://localhost:8096/students/9" } }
+      ]
+    },
+    {
+      "name": "03 Advanced JPA (:8093)",
+      "item": [
+        { "name": "Paginated & Sorted Students", "request": { "method": "GET", "url": "http://localhost:8093/api/adv-students?page=0&size=3&sortBy=marks&direction=desc" } },
+        { "name": "Filter by Department", "request": { "method": "GET", "url": "http://localhost:8093/api/adv-students?department=CSE" } },
+        { "name": "JPQL Top Scorers", "request": { "method": "GET", "url": "http://localhost:8093/api/adv-students/top-scorers?minMarks=85" } },
+        { "name": "JPQL By City (One-to-One)", "request": { "method": "GET", "url": "http://localhost:8093/api/adv-students/city/Bengaluru" } },
+        { "name": "JPQL By Course (Many-to-Many)", "request": { "method": "GET", "url": "http://localhost:8093/api/adv-students/course/CS301" } },
+        { "name": "JPQL Department Summary", "request": { "method": "GET", "url": "http://localhost:8093/api/adv-students/department-summary" } }
+      ]
+    },
+    {
+      "name": "04 Validation & Exceptions (:8094)",
+      "item": [
+        {
+          "name": "POST Invalid Student (400)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"studentName\": \"\",\n  \"department\": \"CSE\",\n  \"email\": \"bad-email\",\n  \"marks\": 150\n}" },
+            "url": "http://localhost:8094/students"
+          }
+        },
+        { "name": "PATCH Invalid Marks (400 InvalidMarksException)", "request": { "method": "PATCH", "url": "http://localhost:8094/students/1/marks?marks=120" } },
+        { "name": "GET Missing Student (404 StudentNotFoundException)", "request": { "method": "GET", "url": "http://localhost:8094/students/999" } }
+      ]
+    },
+    {
+      "name": "09-12 Cloud, Gateway, Resilience4J & Kafka",
+      "item": [
+        { "name": "Gateway -> Students", "request": { "method": "GET", "url": "http://localhost:8080/api/students" } },
+        { "name": "Gateway -> Courses", "request": { "method": "GET", "url": "http://localhost:8080/api/courses" } },
+        { "name": "Gateway -> Marks Report (OpenFeign)", "request": { "method": "GET", "url": "http://localhost:8080/api/marks/report/1" } },
+        { "name": "Resilience4J Call Course", "request": { "method": "GET", "url": "http://localhost:8084/api/resilience/courses/1" } },
+        { "name": "Resilience4J State", "request": { "method": "GET", "url": "http://localhost:8084/api/resilience/state" } },
+        {
+          "name": "Kafka Publish Student Event",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"studentId\": 101,\n  \"studentName\": \"Meera Krishnan\",\n  \"department\": \"IT\",\n  \"email\": \"meera@wtn.edu\"\n}" },
+            "url": "http://localhost:8085/api/students/register"
+          }
+        },
+        { "name": "Kafka Inspect Consumed Events", "request": { "method": "GET", "url": "http://localhost:8086/api/events" } }
+      ]
+    },
+    {
+      "name": "19 Full Stack Capstone (JWT + RBAC Gateway :9080)",
+      "item": [
+        {
+          "name": "Login Admin (save jwtToken)",
+          "event": [{ "listen": "test", "script": { "exec": ["const json = pm.response.json();", "if (json.token) pm.collectionVariables.set('jwtToken', json.token);"] } }],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"username\": \"admin\",\n  \"password\": \"admin123\"\n}" },
+            "url": "http://localhost:9080/api/auth/login"
+          }
+        },
+        { "name": "GET Students (Bearer JWT)", "request": { "method": "GET", "header": [{ "key": "Authorization", "value": "Bearer {{jwtToken}}" }], "url": "http://localhost:9080/api/students" } },
+        { "name": "GET Courses (Bearer JWT)", "request": { "method": "GET", "header": [{ "key": "Authorization", "value": "Bearer {{jwtToken}}" }], "url": "http://localhost:9080/api/courses" } },
+        { "name": "GET Marks (Bearer JWT)", "request": { "method": "GET", "header": [{ "key": "Authorization", "value": "Bearer {{jwtToken}}" }], "url": "http://localhost:9080/api/marks" } },
+        { "name": "GET Kafka Notifications (Bearer JWT)", "request": { "method": "GET", "header": [{ "key": "Authorization", "value": "Bearer {{jwtToken}}" }], "url": "http://localhost:9080/api/marks/notifications" } }
+      ]
+    }
+  ]
+}
